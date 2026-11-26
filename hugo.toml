@@ -25,7 +25,10 @@ enableRobotsTXT = true
 
   [[params.socialIcons]]
     name = "linkedin"
-    url = "https://www.linkedin.com/in/CHANGE-ME/"
+    url = "https://www.linkedin.com/in/dlahoza/"
+  [[params.socialIcons]]
+    name = "x"
+    url = "https://x.com/dlahoza"
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/dlahoza"
@@ -36,9 +39,9 @@ enableRobotsTXT = true
   # Giscus: fill in repoId and categoryId from https://giscus.app
   [params.giscus]
     repo = "dlahoza/lahoza.com"
-    repoId = "CHANGE-ME"
+    repoId = "R_kgDOV8ycCA"
     category = "Announcements"
-    categoryId = "CHANGE-ME"
+    categoryId = "DIC_kwDOV8ycCM4DMBrG"
 
 [menu]
   [[menu.main]]
