@@ -1,0 +1,58 @@
+baseURL = "https://lahoza.com/"
+languageCode = "en-us"
+title = "Dmytro Lahoza"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  description = "Personal blog of Dmytro Lahoza"
+  author = "Dmytro Lahoza"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+  comments = true
+
+  [params.homeInfoParams]
+    Title = "Hi, I'm Dmytro 👋"
+    Content = "I write about building things at TensorX, infrastructure, and whatever else I'm thinking about."
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/CHANGE-ME/"
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/dlahoza"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  # Giscus: fill in repoId and categoryId from https://giscus.app
+  [params.giscus]
+    repo = "dlahoza/lahoza.com"
+    repoId = "CHANGE-ME"
+    category = "Announcements"
+    categoryId = "CHANGE-ME"
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 20
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 30
+
+[outputs]
+  home = ["HTML", "RSS"]
