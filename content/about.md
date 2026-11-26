@@ -2,12 +2,16 @@
 title: "About"
 layout: "single"
 comments: false
+hideMeta: true
 ShowReadingTime: false
 ShowBreadCrumbs: false
 ---
 
-Hi, I'm Dmytro. I work at **TensorX**, where we run real workloads on European clouds like OVHcloud and Scaleway.
+Hi, I'm Dmytro. I'm a software engineer in Dublin.\
+I work at **TensorX**, building an AI Cloud. Before that: Verda, Google and Amazon.\
+Most of my work sits where machine learning meets infrastructure.\
+Buzzwords: Go, Kubernetes, distributed systems, and keeping things reliable.
 
-This is where I write longer pieces — some of them also end up on LinkedIn.
+In my free time I build electronics, design and 3D print stuff.
 
-_TODO: add a few lines about your background, what you work on, and how to reach you._
+You can find me on [LinkedIn](https://www.linkedin.com/in/dlahoza/), [GitHub](https://github.com/dlahoza) and [X](https://x.com/dlahoza).
