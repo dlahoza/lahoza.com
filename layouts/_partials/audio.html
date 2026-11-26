@@ -1,0 +1,21 @@
+{{- /*
+  Audio version of a post. Shown when either:
+  - the post's folder (page bundle) contains audio.mp3 / audio.m4a / audio.ogg, or
+  - front matter sets `audio: "https://..."` (e.g. a file hosted elsewhere).
+*/ -}}
+{{- $src := "" }}
+{{- with .Params.audio }}
+  {{- $src = . }}
+{{- else }}
+  {{- with .Resources.GetMatch "audio.*" }}
+    {{- $src = .RelPermalink }}
+  {{- end }}
+{{- end }}
+{{- with $src }}
+<div class="post-audio">
+  <div class="post-audio-label">Listen to this article</div>
+  <audio controls preload="metadata" src="{{ . }}">
+    <a href="{{ . }}">Download the audio</a>
+  </audio>
+</div>
+{{- end }}

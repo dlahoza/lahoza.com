@@ -1,0 +1,16 @@
+.post-audio {
+  margin: 0 0 var(--gap);
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--entry);
+}
+.post-audio-label {
+  font-size: 14px;
+  color: var(--secondary);
+  margin-bottom: 8px;
+}
+.post-audio audio {
+  width: 100%;
+  display: block;
+}
